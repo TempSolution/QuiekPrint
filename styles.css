@@ -1,0 +1,200 @@
+/* Custom CSS to override/extend Bootstrap styles */
+
+/* Ensure full width and sticky header */
+.fixed-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1030; /* Higher than default navbar to be sure */
+}
+
+/* Custom Footer Background Color (As specified: black/dark color) */
+.footer-bg-color {
+    background-color: #333; /* Dark grey/black */
+}
+
+/* Card Styling for clickability and border (as seen in wireframe) */
+.card-clickable {
+    border: 1px solid #ccc;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    /* Optional: Hover effect */
+}
+
+.card-clickable:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Placeholder box for images within the card */
+.placeholder-box {
+    width: 100%;
+    /* Aspect ratio for the image box - adjust height as needed */
+    height: 100px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.placeholder-content {
+    color: #6c757d; /* Gray text for placeholder */
+    font-size: 0.9rem;
+}
+
+/* Slider Placeholder Styling */
+.slider-placeholder {
+    height: 250px; /* Adjust height for the main slider area */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ccc; /* Border as seen in wireframe */
+}
+
+/* Review Slider Area */
+.review-slider-area {
+    background-color: #f8f9fa !important; /* light background */
+}
+
+/* Feature Box Styling */
+.feature-box {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-color: #ccc !important;
+}
+
+.card-title-fontsize{
+    font-size: 15px;
+}
+
+.sliderImgSize{
+    height: 250px;
+    width: 1241px;
+}
+
+.cardImgSize{
+    height: 7rem;
+    width: 10rem;
+}
+
+/* fetaures bottom cards*/
+/* Custom CSS to match the image's style */
+.feature-card {
+    /* Set a light, off-white background similar to the image */
+    background-color: #fcfcfc; 
+    /* Slightly more pronounced shadow than default shadow-sm */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05) !important; 
+    border: none;
+    transition: transform 0.2s; /* Optional hover effect */
+}
+
+/* Custom purple color for icons */
+.feature-card .icon-container i {
+    color: #663399; /* A custom purple, similar to the image */
+}
+
+.shadow-sm {
+    /* box-shadow: var(--bs-box-shadow-sm) !important; */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3) !important;
+}
+
+
+/*  login popup css */
+
+
+
+/* Hide navigation links on small screens initially, Bootstrap will handle the toggle */
+@media (max-width: 991.98px) {
+    /* Adjust padding for main content on mobile */
+    main {
+        padding-top: 80px !important; /* Increase padding to account for header height on mobile */
+    }
+
+    /* Make cards fill the space better on extra small/small screens (2 cards per row) */
+    .row > .col-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .sliderImgSize{
+    height: 250px;
+    width: 500px; 
+    }
+    .cardImgSize{
+    height: 7rem;
+    width: 10rem;
+}
+    
+}
+
+/* Custom CSS to match the image's style */
+
+/* Modal Content Styling */
+.login-content {
+    /* Large rounded corners */
+    border-radius: 1rem; 
+    /* White background with a subtle shadow */
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1); 
+    border: none;
+}
+
+/* Close Button Position */
+.login-content .custom-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    opacity: 0.6; /* Slight transparency for the icon */
+    z-index: 10;
+}
+
+/* Input Fields Styling */
+.custom-input {
+    padding: 0.8rem 1rem;
+    border-radius: 0.5rem; /* Slightly rounded input fields */
+    border: 1px solid #ced4da;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+.custom-input:focus {
+    /* Remove default Bootstrap blue shadow, keep borders clean */
+    border-color: #ced4da;
+    box-shadow: none; 
+}
+
+/* Labels */
+.small-label {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+/* Sign In Button Styling */
+.sign-in-btn {
+    background-color: #1a1a1a;
+    border: none;
+    color: white;
+    font-size: 1.1rem;
+    padding: 0.75rem 0;
+    border-radius: 0.5rem; /* Rounded button corners */
+}
+.sign-in-btn:hover {
+    background-color: #000;
+}
+
+/* Forgot Password Link Styling */
+.forgot-link {
+    color: #4A90E2; /* Custom blue color from the image */
+    text-decoration: none;
+    font-weight: 500;
+}
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* Optional: Adjust modal size for smaller screens if needed */
+@media (min-width: 576px) {
+    .login-dialog {
+        max-width: 400px;
+    }
+}
